@@ -1,0 +1,29 @@
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  width: 300px;
+  margin: auto;
+}
+
+input {
+  display: block;
+  width: 100%;
+  margin: 5px 0;
+  padding: 6px;
+}
+
+button {
+  padding: 6px;
+  margin-top: 5px;
+}
+
+.book {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px;
+  padding: 5px;
+  background: #f0f0f0;
+}
