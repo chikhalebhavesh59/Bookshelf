@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "title": "baghban",
+        "author": "raj",
+        "category": "story",
+        "available": true
+    },
+    {
+        "id": 2,
+        "title": "chava",
+        "author": "xyz",
+        "category": "bio",
+        "available": true
+    }
+]
